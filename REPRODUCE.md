@@ -2,7 +2,19 @@
 
 This entry runs existing offline verifiers. It does not rerun an Actor, Judge, simulator, training job or cluster allocation. Passing means saved evidence reproduces the reported analyses; it does not provide new observations or independent human validation.
 
-## Set up once
+## Latest curated analysis export (November 30)
+
+The [November 20–22 findings](project/research_update_2026-11-30/README.md) have a separate standard-library-only verifier:
+
+```sh
+python3 -B project/research_update_2026-11-30/verify_update.py
+```
+
+It checks 26 exported evidence hashes and 1,541 CSV rows across five studies: core binary/three-class metrics, paired corrections, failure denominators and P/F/T coverage. It also confirms that the latest P/F/T Judge metrics remain null and recorded calls remain zero. The package contains selected saved analyses, not all raw requests, responses or new execution code. This command does not recompute bootstrap intervals or independently verify semantic labels. A/B, ablation and challenge analyses were additionally rechecked against complete local saved runs before publishing; see [validation](project/research_update_2026-11-30/VALIDATION.json) and [source manifest](project/research_update_2026-11-30/SOURCE_MANIFEST.json).
+
+The older `verify.py` below retains its four historical checks; it does not cover the November 30 export. No experiment launcher is invoked by either entry.
+
+## Earlier study: set up once
 
 Use Python 3.13 (verified for this closeout) and an isolated environment. Dependency installation requires a package source; verification itself uses local files only.
 
