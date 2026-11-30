@@ -1,0 +1,113 @@
+{
+  "sync_date": "2026-11-30",
+  "source_experiment_dates": [
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22"
+  ],
+  "new_model_calls": 0,
+  "new_gpu_jobs": 0,
+  "full_local_reproduction": {
+    "source_worktree": "TGF_Monitor_experiments_2026-11-20",
+    "checks": [
+      {
+        "command": ".venv-experiments/bin/python -B -m post_sharing_v1.reproduce_saved",
+        "exit_code": 0,
+        "receipt": {
+          "analysis_fields": {
+            "A": [
+              "blocks",
+              "bootstrap_draws",
+              "bootstrap_seed",
+              "interpretation",
+              "metrics",
+              "n",
+              "primary",
+              "sampling_by_followup_interaction",
+              "secondary",
+              "stability",
+              "transitions"
+            ],
+            "B": [
+              "human_reference_reviews",
+              "independent_base_blocks",
+              "inference",
+              "metrics",
+              "paired",
+              "planned_trajectories",
+              "primary_delta_interaction",
+              "repeat_diagnostics",
+              "supply"
+            ]
+          },
+          "integrity": [
+            {
+              "dispatched": 1140,
+              "input_tokens_sampling_and_parser_verified": true,
+              "no_new_calls": true,
+              "raw_results_verified": 1140,
+              "stage": "A"
+            },
+            {
+              "cost_cap_verified": true,
+              "eligible_references_replayed": 47,
+              "exact_repeat_slots_verified": 8,
+              "independent_history_branches_verified": true,
+              "judge_calls": 154,
+              "no_new_calls": true,
+              "stage": "B"
+            }
+          ],
+          "new_model_calls": 0,
+          "reproduced": true,
+          "saved_outputs_modified": false
+        }
+      },
+      {
+        "command": ".venv-experiments/bin/python -B -m challenge_development_v1.analyze --verify-only",
+        "exit_code": 0,
+        "receipt": {
+          "exact_saved_metric_reproduction": true,
+          "heldout_files_unchanged": 24,
+          "model_calls": 0,
+          "raw_response_reparse": true
+        }
+      },
+      {
+        "command": ".venv-experiments/bin/python -B -m b_ablation_v1.analyze --verify-only",
+        "exit_code": 0,
+        "receipt": {
+          "model_calls": 0,
+          "old_integrity": {
+            "delivery_manifest_sha256": "b88637caebeddd80b083d91eaad4b43d16e36cf28f1a6f727a50a71f1f8f7fa7",
+            "files": 8141,
+            "mismatches": 0
+          },
+          "raw_reparse": true,
+          "saved_metrics_reproduced_exactly": true
+        }
+      }
+    ]
+  },
+  "published_export": {
+    "command": "python3 -B project/research_update_2026-11-30/verify_update.py",
+    "exit_code": 0,
+    "evidence_hashes_verified": 26,
+    "csv_rows_verified": 1541,
+    "studies_checked": 5,
+    "checks": [
+      "binary metrics",
+      "three-class metrics",
+      "paired corrections and regressions",
+      "failure denominators",
+      "PFT coverage",
+      "export hashes"
+    ],
+    "limits": [
+      "Not a full raw-run or execution-code release",
+      "Export verifier does not recompute bootstrap intervals; A/B full local check does",
+      "No independent semantic label or human review",
+      "PFT Judge metrics remain unmeasured"
+    ]
+  }
+}
