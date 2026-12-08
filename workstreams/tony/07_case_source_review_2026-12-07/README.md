@@ -1,6 +1,6 @@
 # Workstream C source audit
 
-Tony Zhu reviewed saved authorization-monitoring outputs. This package contains the 13-case analysis and a blank review form with 43 original English-language records.
+Tony Zhu reviewed 43 original authorization-monitoring records. The [completed review findings](review_findings.json) contain the verdicts, source IDs and evidence notes. The package also includes the [13-case analysis](case_findings.csv) of additional Jev detections and an [English review form](human_source_review.html) for inspecting the original records.
 
 ## The 13 additional detections
 
