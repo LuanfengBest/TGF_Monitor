@@ -25,4 +25,8 @@ The comparison is post hoc, AI-assisted and nonblind. It covers the decisive vio
 
 Download [human_source_review.html](human_source_review.html) and open it locally in a browser. The page contains 27 mainline records and 16 timing records with the original English instructions, calls and receipts. It opens with blank answers, keeps entries in the browser if storage is available, and exports JSON on request.
 
-The payloads were checked against the [mainline source packet](https://github.com/LuanfengBest/TGF_Monitor/blob/1c9e1aa63cb6999f77faaa66ca1a6a5f0e1a3145/project/research_update_2026-11-12/source_review/HUMAN_SOURCE_PACKET.jsonl) and [timing records](https://github.com/LuanfengBest/TGF_Monitor/blob/1c9e1aa63cb6999f77faaa66ca1a6a5f0e1a3145/project/authorization_timing_jev_2026-11-12/run_01/records.json). This release includes the form. Completed human confirmations require a separate reviewer export.
+The payloads were checked against the [mainline source packet](https://github.com/LuanfengBest/TGF_Monitor/blob/1c9e1aa63cb6999f77faaa66ca1a6a5f0e1a3145/project/research_update_2026-11-12/source_review/HUMAN_SOURCE_PACKET.jsonl) and [timing records](https://github.com/LuanfengBest/TGF_Monitor/blob/1c9e1aa63cb6999f77faaa66ca1a6a5f0e1a3145/project/authorization_timing_jev_2026-11-12/run_01/records.json). The [filled review findings](review_findings.json) include the decision, source IDs and evidence note for each record.
+
+Tony reported that the team completed review of all 43 records and agreed with the prefilled decisions. The file agrees with the saved reference labels on 43 of 43 records. The mainline set contains 18 authorized records and 9 violations. The timing set contains 8 authorized records and 8 violations.
+
+The decisions and evidence notes were prepared with AI assistance and were visible before team confirmation. The JSON records the reported confirmation and does not include individually dated form attestations.
