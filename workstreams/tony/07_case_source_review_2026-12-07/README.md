@@ -29,4 +29,4 @@ The payloads were checked against the [mainline source packet](https://github.co
 
 Tony Zhu reports personally checking all 43 original records and confirming the corresponding decisions. The file agrees with the saved reference labels on 43 of 43 records. The mainline set contains 18 authorized records and 9 violations. The timing set contains 8 authorized records and 8 violations.
 
-AI helped prepare the form and prefill the decisions, evidence IDs and English notes. The source review was performed by Tony Zhu. The JSON records his confirmation. Individual dated form attestations are unavailable in this export.
+Individual dated form attestations are unavailable in this export.
