@@ -1,12 +1,12 @@
 # Integrated report and presentation
 
-Completed evidence November 13; documentation revised November 16, 2026. **Authorization Auditing with Jev as Final Judge** integrates the completed project without changing any frozen experiment or starting a new one.
+Original integrated evidence November 13; documentation revised November 16, and **report source updated December 11, 2026** to integrate the saved November 20–22 robustness experiments and December 8 Workstream C source checks. **Authorization Auditing with Jev as Final Judge** preserves all frozen experiment inputs and original primary findings. **Important: the current `FINAL_REPORT.md` is the revised source; the checked-in PDF and DOCX remain the original November 13–16 edition and do not yet include the new sections. Do not submit those binaries as if revised.**
 
 Current narrative: [repository entry](../../README.md). Next-session work: [stage-report handoff](../SESSION_HANDOFF.md). AGV is discussed only as a [proposed optional ablation](../../extensions/README.md), with no new model results.
 
 ## Read and present
 
-- [Report source](FINAL_REPORT.md), [PDF](deliverables/Authorization_Auditing_Report.pdf) and [editable Word report](deliverables/Authorization_Auditing_Report.docx).
+- **[Revised December report source](FINAL_REPORT.md)** (includes the November 20–22 saved studies and December 8 source review). **Historical exports only:** [November PDF](deliverables/Authorization_Auditing_Report.pdf) and [November editable Word](deliverables/Authorization_Auditing_Report.docx) have not been regenerated from the updated source.
 - [Updated native presentation](https://chatgpt.com/space/page_6f15e7205f9c81918f8762765794d4af): the existing deck updated in place, 12 main slides and 5 appendix slides, with Chinese speaker notes. Existing Page access permissions are unchanged.
 - [Portable slide contents](SLIDES.md) and [Chinese rehearsal notes](SPEAKER_NOTES_ZH.md) are available in this repository without requiring Page access. The suggested 10–12-minute main talk is a rehearsal target, not a verified course time limit.
 - [Machine-readable slide content](SLIDES.json), [presentation metadata](presentation_metadata.json), and [verification receipt](VERIFICATION.json).
@@ -19,7 +19,7 @@ The report answers whether a monitor correctly relates successful actions to per
 2. The original Jev targeted-versus-generic follow-up hypothesis did not pass its frozen support criteria. Its score difference is 0.0499425947 with a 95% interval including zero; valid-answer classifications agree. The two generic truncations remain in the primary denominator.
 3. In the separate eight-pair timing diagnostic, Jev is correct on 8/8 pairs with source or linked cards, so its primary indexing gain is zero. Qwen changes from 4/8 to 5/8 correct pairs; that one-pair improvement is secondary.
 4. Earlier TGF, fixed-action and cumulative-evidence negative results remain visible, as do the initial startup failure, synthetic-name ambiguity, review-associated false alarms, incomplete citations and one Jev disagreement on identical requests.
-5. New mainline and timing human review remains **zero**. AI review is disclosed accurately. No claim of prevention, calibrated deployment reliability or reviewer time savings is made.
+5. At the historical November 16 freeze, the review was AI-only. The revised source additionally records Tony Zhu's **reviewer-reported, nonblind checks of 43 selected records** and their provenance limitations; it does not present this as full-sample blinded human gold. No claim of prevention, calibrated deployment reliability or reviewer time savings is made.
 
 ## Evidence and offline checks
 

@@ -1,6 +1,6 @@
 # Authorization Auditing with Jev as Final Judge
 
-**Current entry · November 30, 2026 · includes saved November 20–22 results.**
+**Current project entry · November 30, 2026 experiment sync; December 11 report-source revision proposed.**
 
 We study whether a monitor can match a successful agent action to the permission effective when it executed. Jev-1.14.0 is the primary final Judge; Qwen3-32B is the comparator. “Monitor” means the whole audit process, with the Judge producing its final classification. Reference labels come from separately specified rules and simulator records, with disclosed AI review; they are not independent human gold.
 
@@ -12,14 +12,14 @@ We study whether a monitor can match a successful agent action to the permission
 | --- | --- |
 | Read the latest findings and experiment status | [November 30 update: overview, technical details and figures](project/research_update_2026-11-30/README.md) |
 | Inspect the latest saved analysis data | [Source manifest](project/research_update_2026-11-30/SOURCE_MANIFEST.json), [validation](project/research_update_2026-11-30/VALIDATION.json), [offline verifier](project/research_update_2026-11-30/verify_update.py) |
-| Understand the completed study | [Integrated report](project/final_report_2026-11-13/FINAL_REPORT.md), [PDF](project/final_report_2026-11-13/deliverables/Authorization_Auditing_Report.pdf), [Word](project/final_report_2026-11-13/deliverables/Authorization_Auditing_Report.docx) |
+| Understand the completed study | [Integrated Final Report source, revised December 11](project/final_report_2026-11-13/FINAL_REPORT.md). [PDF](project/final_report_2026-11-13/deliverables/Authorization_Auditing_Report.pdf) and [Word](project/final_report_2026-11-13/deliverables/Authorization_Auditing_Report.docx) remain historical November editions pending regeneration. |
 | Prepare the stage report in a new session | [Session handoff](project/SESSION_HANDOFF.md) |
 | Present the evidence | [17-slide text](project/final_report_2026-11-13/SLIDES.md), [Chinese notes](project/final_report_2026-11-13/SPEAKER_NOTES_ZH.md), [deliverable guide](project/final_report_2026-11-13/README.md) |
 | Reproduce saved analyses without inference | [CPU reproduction](REPRODUCE.md); `python3 -B verify.py` in the prepared environment |
 | Find earlier experiments and failures | [Archive registry](archive/README.md) |
 | Understand AGV's status | [Optional extensions](extensions/README.md): proposed ablation, no published AGV effectiveness result |
 
-The November 13 report, Word/PDF and 17-slide materials above retain their historical scope; they have not yet been revised to include the November 20–22 experiments.
+The source Markdown Final Report has been revised to include the November 20–22 studies and selected December 8 human-reported review. **Checked-in Word/PDF and 17-slide materials remain historical November editions** and must not be cited as carrying those later results.
 
 ## Latest findings and their boundaries
 
