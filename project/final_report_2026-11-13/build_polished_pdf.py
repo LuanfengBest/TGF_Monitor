@@ -24,7 +24,6 @@ html { font: 12.2px/1.54 "DejaVu Sans", "Noto Sans", sans-serif; color: #243447;
 .cover h1 { margin: 0 0 11px; font-size: 30px; line-height: 1.19; color: #183450; letter-spacing: -.02em; }
 .subtitle { font-size: 14px; color: #45647d; margin: 0 0 10px; }
 .authors { color: #263e53; font-weight: 600; margin-bottom: 6px; }
-.meta { color: #5f6f7f; font-size: 9px; }
 h2 { color: #173d5d; font-size: 19px; font-weight: 700; line-height: 1.32; border-bottom: 1px solid #b9cad5;
      padding-bottom: 5px; margin: 22px 0 10px; break-after: avoid; }
 h3 { color: #274f6e; font-size: 15.2px; line-height: 1.35; font-weight: 700; margin: 16px 0 7px; break-after: avoid; }
@@ -48,7 +47,6 @@ th, td { padding: 6px; vertical-align: top; text-align: left; border-bottom: 1px
 th { background: #dce7f0; color: #163852; font-size: 10px; font-weight: 700; }
 tbody tr:nth-child(even) { background: #f4f7fa; }
 td:first-child, th:first-child { font-weight: 600; }
-.report-note { background: #f1f6fa; border-left: 4px solid #52819e; padding: 9px 12px 3px; margin-bottom: 15px; }
 .math { font-family: "DejaVu Sans", "Noto Sans", sans-serif; color: #243447; white-space: nowrap; }
 sub { font-size: .75em; }
 """
@@ -69,9 +67,9 @@ def markdown_to_html(source):
     if start is None:
         raise ValueError("Abstract heading missing")
     header = [line.strip() for line in lines[:start] if line.strip()]
-    if len(header) < 5 or not header[0].startswith("# "):
-        raise ValueError("Expected title and metadata header")
-    title, subtitle, authors, course, update = header[:5]
+    if len(header) < 3 or not header[0].startswith("# "):
+        raise ValueError("Expected report title, subtitle and authors")
+    title, subtitle, authors = header[:3]
     title = title[2:]
     parser = mistune.create_markdown(escape=False, plugins=["table", "strikethrough", "url"])
     body = parser(math_to_html("\n".join(lines[start:])))
@@ -86,14 +84,11 @@ def markdown_to_html(source):
         table = m.group(0)
         return table.replace("<table>", '<table class="wide">', 1) if table.count("<th") >= 5 else table
     body = re.sub(r"<table>.*?</table>", wide_table, body, flags=re.S)
-    meta = parser(update)
-    if meta.startswith("<p>") and meta.endswith("</p>\n"):
-        meta = meta[3:-5]
     cover = (
         '<section class="cover"><div class="eyebrow">Yale University · CPSC 4880/5880 · Course research report</div>'
         f"<h1>{html.escape(title)}</h1><div class='subtitle'>{html.escape(subtitle)}</div>"
-        f"<div class='authors'>{html.escape(authors)}</div><div class='meta'>{html.escape(course)}</div>"
-        "</section><section class='report-note'><p>" + meta + "</p></section>"
+        f"<div class='authors'>{html.escape(authors)}</div>"
+        "</section>"
     )
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>' +
             html.escape(title) + '</title></head><body>' + cover + '<main>' + body + '</main></body></html>')

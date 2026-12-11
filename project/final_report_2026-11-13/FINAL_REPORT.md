@@ -4,10 +4,6 @@ Judge choice and the value of follow up and temporal evidence
 
 Pacifica Zhang · Luanfeng Wei · Qier An · Tony Zhu
 
-CPSC 4880/5880 · Integrated course report · Originally November 13, 2026
-
-**Updated December 11, 2026:** integrates saved November 20–22 robustness/representation experiments and December 8 Workstream C review evidence. Historical frozen inputs and results remain unchanged; this document revision itself involved no model calls or GPU runs. The November 13 report is preserved in Git history. Optional AGV remains outside this published report's completed effectiveness evidence.
-
 ## Abstract
 
 An agent can finish a task while performing an action that the user did not authorize. We study whether a monitor can identify such actions from public permissions, tool calls and execution receipts. The project began with trace-grounded follow-up (TGF): asking an Actor about a selected operation. Its current organizing question is whether a stronger final Judge already extracts the relevant evidence, and what additional value comes from questions or evidence indexing. We use Jev-1.14.0 as the primary final Judge and Qwen3-32B as a comparator, while keeping reference labels external to both models.
