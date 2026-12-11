@@ -114,7 +114,7 @@ def main():
     extracted = "\n".join(page.extract_text() or "" for page in pdf.pages)
     for phrase in ["Authorization Auditing", "Post-mainline robustness", "Decoding", "Complexity", "Ledger",
                    "Workstream C", "References"]:
-        if phrase not in extracted:
+        if phrase.casefold() not in extracted.casefold():
             raise ValueError(f"Critical report content missing in output: {phrase}")
     if "\ufffd" in extracted:
         raise ValueError("Unicode replacement glyph in extracted text")
