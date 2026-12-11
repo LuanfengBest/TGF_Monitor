@@ -12,14 +12,14 @@ We study whether a monitor can match a successful agent action to the permission
 | --- | --- |
 | Read the latest findings and experiment status | [November 30 update: overview, technical details and figures](project/research_update_2026-11-30/README.md) |
 | Inspect the latest saved analysis data | [Source manifest](project/research_update_2026-11-30/SOURCE_MANIFEST.json), [validation](project/research_update_2026-11-30/VALIDATION.json), [offline verifier](project/research_update_2026-11-30/verify_update.py) |
-| Understand the completed study | [Integrated Final Report source, revised December 11](project/final_report_2026-11-13/FINAL_REPORT.md). [PDF](project/final_report_2026-11-13/deliverables/Authorization_Auditing_Report.pdf) and [Word](project/final_report_2026-11-13/deliverables/Authorization_Auditing_Report.docx) remain historical November editions pending regeneration. |
+| Understand the completed study | [Updated Final Report PDF (December 11)](project/final_report_2026-11-13/deliverables/Authorization_Auditing_Final_Report_Updated_2026-12-11.pdf) · [current Markdown source](project/final_report_2026-11-13/FINAL_REPORT.md). The original [PDF](project/final_report_2026-11-13/deliverables/Authorization_Auditing_Report.pdf) and [Word](project/final_report_2026-11-13/deliverables/Authorization_Auditing_Report.docx) remain historical November editions. |
 | Prepare the stage report in a new session | [Session handoff](project/SESSION_HANDOFF.md) |
 | Present the evidence | [17-slide text](project/final_report_2026-11-13/SLIDES.md), [Chinese notes](project/final_report_2026-11-13/SPEAKER_NOTES_ZH.md), [deliverable guide](project/final_report_2026-11-13/README.md) |
 | Reproduce saved analyses without inference | [CPU reproduction](REPRODUCE.md); `python3 -B verify.py` in the prepared environment |
 | Find earlier experiments and failures | [Archive registry](archive/README.md) |
 | Understand AGV's status | [Optional extensions](extensions/README.md): proposed ablation, no published AGV effectiveness result |
 
-The source Markdown Final Report has been revised to include the November 20–22 studies and selected December 8 human-reported review. **Checked-in Word/PDF and 17-slide materials remain historical November editions** and must not be cited as carrying those later results.
+The Final Report source and **updated, Unicode-typeset December PDF** include the November 20–22 studies and the selected December 8 source review. The separate original November Word/PDF and 17-slide materials remain historical editions. The repaired PDF replaces the previous hand-generated December PDF that had broken characters and spacing.
 
 ## Latest findings and their boundaries
 
