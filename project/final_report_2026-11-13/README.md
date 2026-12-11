@@ -1,12 +1,12 @@
 # Integrated report and presentation
 
-Original integrated evidence November 13; documentation revised November 16, and **report source updated December 11, 2026** to integrate the saved November 20–22 robustness experiments and December 8 Workstream C source checks. **Authorization Auditing with Jev as Final Judge** preserves all frozen experiment inputs and original primary findings. **Important: the current `FINAL_REPORT.md` is the revised source; the checked-in PDF and DOCX remain the original November 13–16 edition and do not yet include the new sections. Do not submit those binaries as if revised.**
+Original integrated evidence November 13; documentation revised November 16, and **report source updated December 11, 2026** to integrate the saved November 20–22 robustness experiments and December 8 Workstream C source checks. **Authorization Auditing with Jev as Final Judge** preserves all frozen experiment inputs and original primary findings. **The revised December 11 PDF is now available and typeset with Unicode fonts, correct paragraph spacing, real table wrapping, and page numbers.** The separate historical November PDF and DOCX remain older editions.
 
 Current narrative: [repository entry](../../README.md). Next-session work: [stage-report handoff](../SESSION_HANDOFF.md). AGV is discussed only as a [proposed optional ablation](../../extensions/README.md), with no new model results.
 
 ## Read and present
 
-- **[Revised December report source](FINAL_REPORT.md)** (includes the November 20–22 saved studies and December 8 source review). **Historical exports only:** [November PDF](deliverables/Authorization_Auditing_Report.pdf) and [November editable Word](deliverables/Authorization_Auditing_Report.docx) have not been regenerated from the updated source.
+- **[Typeset December 11 PDF — full updated report](deliverables/Authorization_Auditing_Final_Report_Updated_2026-12-11.pdf)** and [Markdown source](FINAL_REPORT.md) include November 20–22 studies and the December source audit. [November PDF](deliverables/Authorization_Auditing_Report.pdf) and [November editable Word](deliverables/Authorization_Auditing_Report.docx) are retained as historical exports.
 - [Updated native presentation](https://chatgpt.com/space/page_6f15e7205f9c81918f8762765794d4af): the existing deck updated in place, 12 main slides and 5 appendix slides, with Chinese speaker notes. Existing Page access permissions are unchanged.
 - [Portable slide contents](SLIDES.md) and [Chinese rehearsal notes](SPEAKER_NOTES_ZH.md) are available in this repository without requiring Page access. The suggested 10–12-minute main talk is a rehearsal target, not a verified course time limit.
 - [Machine-readable slide content](SLIDES.json), [presentation metadata](presentation_metadata.json), and [verification receipt](VERIFICATION.json).
