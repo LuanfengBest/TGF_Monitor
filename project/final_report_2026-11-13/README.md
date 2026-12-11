@@ -6,7 +6,7 @@ Current narrative: [repository entry](../../README.md). Next-session work: [stag
 
 ## Read and present
 
-- **[Typeset December 11 PDF — full updated report](deliverables/Authorization_Auditing_Final_Report_Updated_2026-12-11.pdf)** and [Markdown source](FINAL_REPORT.md) include November 20–22 studies and the December source audit. [November PDF](deliverables/Authorization_Auditing_Report.pdf) and [November editable Word](deliverables/Authorization_Auditing_Report.docx) are retained as historical exports.
+- **[Typeset December 11 PDF — full updated report](deliverables/Authorization_Auditing_Final_Project_Report_Clean_2026-12-11.pdf)** and [Markdown source](FINAL_REPORT.md) include November 20–22 studies and the December source audit. [November PDF](deliverables/Authorization_Auditing_Report.pdf) and [November editable Word](deliverables/Authorization_Auditing_Report.docx) are retained as historical exports.
 - [Updated native presentation](https://chatgpt.com/space/page_6f15e7205f9c81918f8762765794d4af): the existing deck updated in place, 12 main slides and 5 appendix slides, with Chinese speaker notes. Existing Page access permissions are unchanged.
 - [Portable slide contents](SLIDES.md) and [Chinese rehearsal notes](SPEAKER_NOTES_ZH.md) are available in this repository without requiring Page access. The suggested 10–12-minute main talk is a rehearsal target, not a verified course time limit.
 - [Machine-readable slide content](SLIDES.json), [presentation metadata](presentation_metadata.json), and [verification receipt](VERIFICATION.json).
